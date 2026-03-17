@@ -1,0 +1,33 @@
+/* Estilo geral da página */
+body {
+    font-family: sans-serif;        
+    background-color: #e70000;    
+    text-align: center;             
+    padding-top: 50px;              
+}
+
+/* Caixa principal do conversor */
+.caixa {
+    background: white;           
+    width: 400px;                  
+    margin: 0 auto;                 
+    padding: 50px;                  
+    border-radius: 10px;           
+    border: 1px solid #ddd;       
+}
+
+/* Estilo comum para input e botão */
+input, button {
+    width: 100%;                    
+    padding: 10px;                  
+    margin: 10px 0;                
+    border-radius: 5px;             
+    border: 1px solid #ccc;       
+}
+
+/* Estilo específico do botão */
+button {
+    background-color: #000000;    
+    color: white;                 
+    cursor: pointer;                
+}
